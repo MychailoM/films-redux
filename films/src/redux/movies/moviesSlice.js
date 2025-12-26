@@ -47,4 +47,4 @@ const initialState = {
 
 const moviesSlice = createSlice({ initialState, name: "movies", reducers: {} });
 
-export default moviesSlice.reducer;
+export default moviesSlice.reducer; //можлива помилка через те що зверху reducers  а тут reducer
