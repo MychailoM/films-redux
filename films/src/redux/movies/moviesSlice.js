@@ -45,6 +45,6 @@ const initialState = {
   ],
 };
 
-const moviesSlice = createSlice({ initialState, name: "movies", reducers: {} });
+const moviesSlice = createSlice({ initialState, name: "movies", reducers: {}});
 
 export default moviesSlice.reducer;
