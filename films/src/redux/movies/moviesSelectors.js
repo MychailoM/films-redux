@@ -44,41 +44,7 @@ export const selectMoviesStat = createSelector(
       byGenre: stats.byGenre,
     };
   }
-  //     movies.reduce((stats, movie) => {
-  //         stats.total += 1;
-  //         stats.movieRating += movie.rating;
-  //         if(movie.isFavorite){
-  //             stats.favorites += 1;
-  //         }
-  //         stats.byGenre[movie.genre = (stats.byGenre[movie.genre] || 0) +1];
-  //         return stats;
-  //     },
-  //     {
-  //         total: 0,
-  //         favorites: 0,
-  //         movieRating: 0,
-  //         byGenre: {}
-  //     }
-  // )
 
-  // let ratingSum = 0;
-  // const stats = {
-  //     total: movies.length,
-  //     favorites: 0,
-  //     movieRating: 0,
-  //     byGenre: {},
-  // };
-
-  // movies.forEach(movie => {
-  //     ratingSum += movie.rating;
-  //     if (movie.isFavorite)
-  //         stats.favorites++;
-  //         stats.byGenre[movie.genre] = (stats.byGenre[movie.genre] || 0) +1;
-  // });
-
-  // stats.movieRating = movies.length ? (ratingSum / movies.length).toFixed(1) : 0;
-
-  // return stats;
 );
 
 export const selectTopMovies = createSelector(

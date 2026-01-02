@@ -3,7 +3,7 @@ import {selectFilteredMovies} from '../redux/movies/moviesSelectors';
 import {MovieItem} from "./MovieItem";
 
 export const MovieList = () => {
-    const movies = useSelector(selectFilteredMovies());
+    const movies = useSelector(selectFilteredMovies);
 
     return(
         <ul>

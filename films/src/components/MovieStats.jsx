@@ -7,8 +7,7 @@ export const MovieStats = () => {
     <div>
         <h2>Statistics</h2>
         <p>total movies: {stats.total}</p>
-        <p>favorites: {stats.favorites}</p>
-        <p>average rating: {stats.movieRating}</p>
+        <p>favorites: {stats.favorites}</p>        
         <p>by genre: 
             {Object.entries(stats.byGenre).map(([genre, count]) => (
                 <span key={genre}>{genre}: {count}</span>
